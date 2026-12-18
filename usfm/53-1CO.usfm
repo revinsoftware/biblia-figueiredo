@@ -1,0 +1,477 @@
+\id 1CO Bíblia Figueiredo, edição Toma e Lê 0.9.0
+\usfm 3.0
+\ide UTF-8
+\rem Bíblia Figueiredo, edição Toma e Lê (tomaele.com.br). Tradução do Pe. António Pereira de Figueiredo, estabelecida pelo Toma e Lê a partir das edições de 1782, 1828, 1885 e 1950. Licença CC BY 4.0.
+\h 1 Coríntios
+\toc1 1 Coríntios
+\toc2 1 Coríntios
+\mt1 1 Coríntios
+\c 1
+\p
+\v 1 Paulo, chamado Apóstolo de Jesus Cristo por vontade de Deus, e Sóstenes, nosso irmão.
+\v 2 À igreja de Deus, que está em Corinto, aos santificados em Jesus Cristo, chamados santos, com todos os que invocam o nome de nosso Senhor Jesus Cristo, em qualquer lugar que seja, em que nós próprios estejamos.
+\v 3 Graça vos seja aumentada, e paz da parte de Deus, nosso Pai, e da do nosso Senhor Jesus Cristo.
+\v 4 Graças dou incessantemente ao meu Deus por vós, por causa da graça de Deus, que vos foi dada em Jesus Cristo:
+\v 5 Porque em todas as coisas sois enriquecidos nele em toda a palavra e em toda a ciência:
+\v 6 Assim como tem sido confirmado em vós o testemunho de Cristo:
+\v 7 De maneira que nada vos falta em graça alguma, esperando vós a manifestação de nosso Senhor Jesus Cristo.
+\v 8 O qual também vos confirmará até ao fim sem crime, no dia da vinda de nosso Senhor Jesus Cristo.
+\v 9 Fiel é Deus: Pelo qual fostes chamados à companhia de seu filho Jesus Cristo nosso Senhor.
+\v 10 Mas, irmãos, rogo-vos, pelo nome de nosso Senhor Jesus Cristo, que todos digais uma mesma coisa, e que não haja entre vós cismas: Antes sejais perfeitos em um mesmo sentimento, e em um mesmo parecer.
+\v 11 Porque de vós, irmãos meus, se me tem significado pelos que são de Cloé, que há contendas entre vós.
+\v 12 E digo isto, porque cada um de vós diz: Eu na verdade sou de Paulo: E eu de Apolo: Pois eu de Cefas: E eu de Cristo.
+\v 13 Está dividido Cristo? Porventura Paulo foi crucificado por vós? Ou haveis sido batizados em nome de Paulo?
+\v 14 Dou graças a Deus, porque não tenho batizado a nenhum de vós, senão a Crispo, e a Caio.
+\v 15 Para que nenhum diga que fostes batizados em meu nome.
+\v 16 E batizei também a família de Estéfanas: Não sei porém se tenho batizado a algum outro.
+\v 17 Porque não me enviou Cristo a batizar, mas a pregar o Evangelho: Não em sabedoria de palavras, para que não seja feita vã a cruz de Cristo.
+\v 18 Porque a palavra da cruz é na verdade uma estultícia para os que se perdem: Mas para os que se salvam, que somos nós, é ela a virtude de Deus.
+\v 19 Porque escrito está: Destruirei a sabedoria dos sábios, e reprovarei a prudência dos prudentes.
+\v 20 Onde está o sábio? onde o doutor da lei? onde o esquadrinhador deste século? Porventura não tem Deus convencido de estultícia a sabedoria deste mundo?
+\v 21 Porque como na sabedoria de Deus não conheceu o mundo a Deus pela sabedoria: Quis Deus fazer salvos aos que cressem nele, pela estultícia da pregação.
+\v 22 Portanto os judeus pedem milagres, como os gregos buscam sabedoria:
+\v 23 Mas nós pregamos a Cristo crucificado: Que é um escândalo de fato para os judeus, e uma estultícia para os gentios.
+\v 24 Mas para os que têm sido chamados assim judeus, como gregos, pregamos a Cristo, virtude de Deus, e sabedoria de Deus:
+\v 25 Pois o que parece em Deus uma estultícia, é mais sábio que os homens: E o que parece em Deus uma fraqueza, é mais forte que os homens.
+\v 26 Vede pois, irmãos, a vossa vocação, porque chamados não foram muitos sábios segundo a carne, não muitos poderosos, não muitos nobres:
+\v 27 Mas as coisas que há loucas do mundo escolheu Deus para confundir aos sábios: E as coisas fracas do mundo escolheu Deus para confundir as fortes:
+\v 28 E as coisas vis, e desprezíveis do mundo escolheu Deus, e aquelas que não são, para destruir as que são:
+\v 29 Para que nenhum homem se glorie na presença dele.
+\v 30 E do mesmo vem serdes vós o que sois em Jesus Cristo, o qual nos tem sido feito por Deus sabedoria, e justiça, e santificação, e redenção:
+\v 31 Para que, como está escrito: O que se gloria, glorie-se no Senhor.
+\c 2
+\p
+\v 1 E eu, quando fui ter convosco, irmãos, fui não com sublimidade de estilo, ou de sabedoria, a anunciar-vos o testemunho de Cristo.
+\v 2 Porque julguei não saber coisa alguma entre vós, senão a Jesus Cristo, e este crucificado.
+\v 3 E eu estive entre vós em fraqueza, e temor, e grande tremor:
+\v 4 Tanto a minha conversação, como a minha pregação não consistiu em palavras persuasivas de humana sabedoria, mas em demonstração de espírito, e de virtude:
+\v 5 Para que a vossa fé não se funde em sabedoria de homens, mas na virtude de Deus.
+\v 6 Isto não obstante, entre os perfeitos falamos da sabedoria: Não porém da sabedoria deste século, nem da dos príncipes deste século, que são destruídos:
+\v 7 Mas falamos da sabedoria de Deus em mistério que está encoberta, da que predestinou antes dos séculos, para nossa glória.
+\v 8 A qual nenhum dos príncipes deste século conheceu: Porque se eles a conheceram, nunca crucificariam ao Senhor da Glória.
+\v 9 Mas assim como está escrito: Que o olho não viu, nem o ouvido ouviu, nem jamais veio ao coração do homem, o que Deus tem preparado, para aqueles que o amam:
+\v 10 Porém Deus no-lo revelou a nós pelo seu espírito: Porque o espírito tudo penetra, ainda o que há de mais oculto na profundidade de Deus.
+\v 11 Porque qual dos homens conhece as coisas que são do homem, senão o espírito do homem, que nele mesmo reside? assim também as que são de Deus, ninguém as conhece, senão o Espírito de Deus.
+\v 12 Ora nós não recebemos o espírito deste mundo, mas sim o espírito que vem de Deus, para sabermos as coisas que por Deus nos foram dadas:
+\v 13 O que também anunciamos não com doutas palavras de humana sabedoria, mas com a doutrina do espírito, acomodando o espiritual ao espiritual.
+\v 14 Mas o homem animal não percebe aquelas coisas, que são do espírito de Deus: Porque lhe parecem uma estultícia, e não as pode entender: Porquanto elas se ponderam espiritualmente.
+\v 15 Mas o espiritual julga todas as coisas: E ele não é julgado de ninguém.
+\v 16 Porquanto quem conheceu o conselho do Senhor, para que o possa instruir? Porém nós sabemos a mente de Cristo.
+\c 3
+\p
+\v 1 E eu, irmãos, não vos pude falar como a espirituais, senão como a carnais. Como a pequeninos em Cristo.
+\v 2 Leite vos dei a beber, não comida: Porque ainda não podíeis: E nem ainda agora podeis: Porque ainda sois carnais.
+\v 3 Porquanto havendo entre vós zelos e contendas: Não é assim que sois carnais, e andais segundo o homem?
+\v 4 Porque dizendo um: Eu certamente sou de Paulo. E outro: Eu de Apolo: Não se está vendo nisto que sois homens? Que é logo Apolo? e que é Paulo?
+\v 5 São uns Ministros daquele a quem crestes, e segundo o que o Senhor deu a cada um.
+\v 6 Eu plantei, Apolo regou: Mas Deus é o que deu crescimento.
+\v 7 Assim que nem o que planta é alguma coisa, nem o que rega: Mas Deus, que dá o crescimento.
+\v 8 E uma mesma coisa é o que planta e o que rega. E cada um receberá a sua recompensa particular segundo o seu trabalho.
+\v 9 Porque nós outros somos uns cooperadores de Deus: Vós sois agricultura de Deus, sois edifício de Deus:
+\v 10 Segundo a graça de Deus, que me foi dada, lancei o fundamento como sábio arquiteto; mas outro edifica sobre ele. Porém veja cada um como edifica sobre ele.
+\v 11 Porque ninguém pode pôr outro fundamento senão o que foi posto, que é Jesus Cristo.
+\v 12 Se algum porém levanta sobre este fundamento edifício de ouro, de prata, de pedras preciosas, de madeira, de feno, de palha,
+\v 13 manifesta será a obra de cada um: Porque o dia do Senhor a demonstrará, porquanto em fogo será descoberta: E qual seja a obra de cada um, o fogo o provará.
+\v 14 Se permanecer a obra do que a sobreedificou, receberá prêmio.
+\v 15 Se a obra de alguém se queimar, padecerá ele detrimento, mas o tal será salvo: Se bem desta maneira como por intervenção do fogo.
+\v 16 Não sabeis vós que sois templo de Deus, e que o espírito de Deus mora em vós?
+\v 17 Se alguém pois violar o Templo de Deus, Deus o destruirá. Porque o Templo de Deus, que sois vós, santo é.
+\v 18 Ninguém se engane a si mesmo: Se algum dentre vós se tem por sábio neste mundo, faça-se insensato para ser sábio.
+\v 19 Porque a sabedoria deste mundo é uma estultícia diante de Deus. Porquanto está escrito: Eu apanharei os sábios na sua mesma astúcia.
+\v 20 E outra vez: O Senhor conhece os pensamentos dos sábios que são vãos.
+\v 21 Portanto nenhum se glorie entre os homens.
+\v 22 Porque todas as coisas são vossas, ou seja Paulo, ou seja Apolo; ou seja Cefas, ou seja o mundo, ou seja a vida, ou seja a morte, ou sejam as presentes, ou sejam as futuras, porque tudo é vosso:
+\v 23 E vós de Cristo: E Cristo de Deus.
+\c 4
+\p
+\v 1 Os homens devem-nos considerar como uns ministros de Cristo: E como uns dispenseiros dos mistérios de Deus.
+\v 2 Ora o que se deseja nos dispenseiros, é que eles se achem fiéis.
+\v 3 A mim pois bem pouco se me dá de ser julgado de vós ou de qualquer outro homem: Pois nem ainda eu me julgo a mim mesmo.
+\v 4 Porque de nada me argui a consciência: Mas nem por isso me dou por justificado: Pois o Senhor é quem me julga.
+\v 5 Pelo que não julgueis antes de tempo, até que venha o Senhor: O qual não só porá às claras o que se acha escondido nas mais profundas trevas, mas descobrirá ainda o que há de mais secreto nos corações: E então cada um receberá de Deus o louvor.
+\v 6 Mas eu, irmãos, tenho representado estas coisas na minha pessoa e na de Apolo, por amor de vós: Para que em nós outros aprendais, que um por causa de outro não se ensoberbeça contra outro fora do que está escrito:
+\v 7 Porque quem é o que te diferença? E que tens tu que não recebesses? Se porém o recebeste, por que te glorias, como se o não tiveras recebido?
+\v 8 Vós já estais fartos, já estais ricos: Vós reinais sem nós: E praza a Deus que reineis, para também nós reinarmos convosco.
+\v 9 Porque entendo que Deus nos tem posto pelos últimos dos Apóstolos, como sentenciados à morte: Porque somos feitos espetáculo ao mundo, e aos Anjos, e aos homens.
+\v 10 Nós néscios por Cristo, e vós sábios em Cristo: Nós fracos, e vós fortes: Vós nobres, e nós desprezíveis.
+\v 11 Até esta hora padecemos até fome, e sede, e desnudez, e somos esbofeteados, e não temos morada segura.
+\v 12 E trabalhamos obrando por nossas próprias mãos: Amaldiçoam-nos, e bendizemos: Perseguem-nos, e sofremos.
+\v 13 Somos blasfemados, e rogamos: Temos chegado a ser como a imundícia deste mundo, como a escória de todos até agora.
+\v 14 Eu não vos escrevo isto, para vos envergonhar, mas admoesto-vos como a filhos meus, que muito amo.
+\v 15 Porque ainda que tenhais dez mil Aios em Cristo, não teríeis todavia muitos pais. Pois eu sou o que vos gerei em Jesus Cristo pelo Evangelho.
+\v 16 Rogo-vos pois que sejais meus imitadores, como também eu o sou de Cristo.
+\v 17 Por isso é que vos enviei Timóteo, que é meu filho muito amado, e fiel no Senhor: Que vos fará saber os meus caminhos, que são em Jesus Cristo, como eu ensino por todas as partes em cada Igreja.
+\v 18 Alguns andam inchados, como se eu não houvesse de ir ter convosco.
+\v 19 Mas brevemente irei ter convosco, se o Senhor quiser: E examinarei, não as palavras dos que assim andam inchados, mas a virtude.
+\v 20 Porque o reino de Deus não consiste nas palavras, mas na virtude.
+\v 21 Que quereis? irei a vós outros com vara, ou com caridade, e espírito de mansidão?
+\c 5
+\p
+\v 1 É fama constante que entre vós há fornicação, e tal fornicação, qual nem ainda entre os gentios, tanto que chega a haver quem abusa da mulher de seu pai.
+\v 2 E andais ainda inchados: E nem ao menos haveis mostrado pena, para que seja tirado dentre vós o que fez tal maldade.
+\v 3 Eu na verdade, ainda que ausente com o corpo, mas presente com o espírito, já tenho julgado como presente aquele que assim se portou.
+\v 4 Em nome de Nosso Senhor Jesus Cristo, congregados vós e o meu espírito, com o poder de Nosso Senhor Jesus:
+\v 5 Seja o tal entregue a satanás, para mortificação da carne, a fim de que a sua alma seja salva no dia de nosso Senhor Jesus Cristo.
+\v 6 Não é boa a vossa jactância. Não sabeis que um pouco de fermento corrompe toda a massa?
+\v 7 Purificai o velho fermento, para que sejais uma nova massa, assim como sois asmos. Porquanto Cristo, que é nossa Páscoa, foi imolado.
+\v 8 E assim solenizemos o nosso convite, não com o fermento velho, nem com o fermento da malícia e da corrupção: Mas com os asmos da sinceridade e da verdade.
+\v 9 Por carta vos escrevi: Que não tivésseis comunicação com os impuros.
+\v 10 Não a entendendo por certo daquela com os fornicários deste mundo, ou com os avarentos, ou ladrões, ou com os que adoram ídolos: De outra sorte deveríeis sair deste mundo.
+\v 11 Mas agora vos escrevi, que não tenhais comunicação com eles: Vindo nisto a dizer que se aquele que se nomeia vosso irmão, é impuro, ou avarento, ou idólatra, ou maldizente, ou dado a bebedices, ou ladrão, com este tal nem comer deveis.
+\v 12 Porque, que me vai a mim em julgar daqueles que estão fora? Porventura não julgais vós daqueles que estão dentro?
+\v 13 Porque Deus julgará aos que estão fora. Tirai do meio de vós outros a esse iníquo.
+\c 6
+\p
+\v 1 Atreve-se algum de vós, tendo negócio contra outro, ir a juízo perante os iníquos, e não à presença dos Santos?
+\v 2 Porventura não sabeis que os Santos hão de um dia julgar a este mundo? E se o mundo há de ser julgado por vós, sois vós porventura indignos de julgar das coisas mínimas?
+\v 3 Não sabeis que havemos de julgar aos Anjos? Pois quanto mais as coisas do século?
+\v 4 Portanto, se tiverdes diferenças por coisas do século: Estabelecei aos que são de menor estimação na Igreja, para julgá-las.
+\v 5 Eu vo-lo digo para confusão vossa. É possível que não haja entre vós um homem sábio, que possa julgar entre seus irmãos?
+\v 6 Mas o que se vê é que um irmão litiga com outro irmão: E isto diante de infiéis.
+\v 7 Já o haver entre vós demandas de uns contra os outros: É sem controvérsia um pecado que cometeis. Por que não sofreis vós antes a injúria? Por que não tolerais antes o dano?
+\v 8 Mas vós mesmos sois os que fazeis a injúria, e os que causais o dano: E isto a vossos próprios irmãos.
+\v 9 Acaso não sabeis que os iníquos não hão de possuir o Reino de Deus? Não vos enganeis: Nem os crapulosos, nem os idólatras, nem os adúlteros.
+\v 10 Nem os efeminados, nem os sodomitas, nem os ladrões, nem os avarentos, nem os que se dão a bebedices, nem os maldizentes, nem os roubadores hão de possuir o reino de Deus.
+\v 11 E tais haveis sido alguns: Mas haveis sido lavados, mas haveis sido santificados, mas haveis sido justificados em nome de nosso Senhor Jesus Cristo, e pelo Espírito do nosso Deus.
+\v 12 Tudo me é permitido, mas nem tudo me convém: Tudo me é permitido, mas eu de ninguém me farei escravo.
+\v 13 Os manjares são para o ventre, e o ventre para os manjares: Mas Deus destruirá tanto aquele como a estes: E o corpo não é para a fornicação mas para o Senhor: E o Senhor para o corpo.
+\v 14 E Deus também ressuscitou ao Senhor: E nos ressuscitará a nós pela sua virtude.
+\v 15 Não sabeis que os vossos corpos são membros de Cristo? Tomarei eu logo os membros de Cristo, e fá-los-ei membros duma prostituta? Deus nos livre de tal.
+\v 16 Não sabeis porventura que o que se ajunta com a prostituta, faz-se um mesmo corpo com ela? Porque serão, disse, dois em uma carne.
+\v 17 Mas o que está unido ao Senhor, é um mesmo espírito com ele.
+\v 18 Fugi da fornicação. Todo o outro pecado, qualquer que o homem cometer, é fora do corpo: Mas o que comete fornicação, peca contra o seu próprio corpo.
+\v 19 Acaso não sabeis que os vossos membros são templo do Espírito Santo, que habita em vós, o qual tendes por vo-lo haver dado Deus, e que não sois mais do que vós mesmos?
+\v 20 Porque vós fostes comprados por um grande preço: Glorificai pois, e trazei a Deus no vosso corpo.
+\c 7
+\p
+\v 1 Pelo que pertence porém às coisas, sobre que me escrevestes: Digo que bom seria a um homem não tocar mulher alguma:
+\v 2 Mas por evitar a fornicação cada um tenha sua mulher, e cada uma tenha seu marido.
+\v 3 O marido pague a sua mulher o que lhe deve, e da mesma maneira também a mulher ao marido.
+\v 4 A mulher não tem poder no seu corpo, mas tem-no o marido. E também da mesma sorte o marido não tem poder no seu corpo, mas tem-no a mulher.
+\v 5 Não vos defraudeis um ao outro, senão talvez de comum acordo por algum tempo, para vos aplicardes à oração: E de novo tornai a coabitar, porque não vos tente satanás, por vossa incontinência.
+\v 6 Porém eu digo-vos isto como uma coisa que se vos perdoa, não por mandamento.
+\v 7 Porque quero que todos vós sejais tais como eu mesmo, porém cada um tem de Deus seu próprio dom: Uns na verdade duma sorte, e outros de outra.
+\v 8 Digo também aos solteiros, e às viúvas: Que lhes é bom se permanecerem assim, como também eu.
+\v 9 Mas se não têm dom de continência casem-se. Porque melhor é casar-se do que abrasar-se.
+\v 10 Mas àqueles que estão unidos em matrimônio, mando, não eu, senão o Senhor, que a mulher se não separe do marido:
+\v 11 E se ela se separar, que fique sem casar, ou que faça paz com seu marido. E o marido tão pouco deixe a sua mulher.
+\v 12 Pelo que toca porém aos mais, eu é que lho digo, não o Senhor. Que se algum irmão tem mulher infiel, e esta consente em coabitar com ele, não a largue.
+\v 13 E que se uma mulher fiel tem marido, que é infiel, e este consente em coabitar com ela, não largue a tal a seu marido.
+\v 14 Porque o marido infiel é santificado pela mulher fiel, e a mulher infiel é santificada pelo marido fiel: Doutra sorte os vossos filhos não seriam limpos, mas agora são santos.
+\v 15 Porém se o infiel se retira, que se retire: Porque neste caso já o nosso irmão, ou a nossa irmã não estão mais sujeitos à escravidão: Mas Deus nos chamou em paz.
+\v 16 Porque donde sabes tu, ó mulher, se salvarás a teu marido? Ou donde sabes tu, ó marido, se salvarás a tua mulher?
+\v 17 Porém todavia cada um conforme o Senhor lhe haja repartido, cada um conforme Deus o haja chamado, assim ande: E isto é como eu o ordeno em todas as igrejas.
+\v 18 É chamado algum sendo circuncidado? Não se dê por incircunciso. É chamado algum incircunciso? Não se circuncide.
+\v 19 A circuncisão nada vale, e a incircuncisão nada vale: Senão a guarda dos mandamentos de Deus.
+\v 20 Cada um na vocação em que foi chamado nela permaneça.
+\v 21 Foste chamado sendo servo? Não te dê cuidado: E se ainda podes ser livre aproveita-te melhor.
+\v 22 Porque o servo que foi chamado no Senhor, liberto é do Senhor: Assim mesmo o que foi chamado sendo livre, servo é de Cristo.
+\v 23 Por preço fostes comprados, não vos façais servos de homens.
+\v 24 Cada um pois, irmãos, permaneça diante de Deus no estado em que foi chamado.
+\v 25 Quanto porém às virgens, não tenho mandamento do Senhor: Mas dou conselho, como quem do Senhor tem alcançado misericórdia, para ser fiel:
+\v 26 Entendo pois que isto é bom, por causa da instante necessidade, porque é bom para o homem o estar assim.
+\v 27 Estás ligado à mulher? Não busques soltura. Estás livre de mulher? Não busques mulher.
+\v 28 Mas se tomares mulher, não pecaste. E se a virgem se casar, não pecou: Todavia os tais padecerão tribulação da carne. E eu quisera poupar-vos a ela.
+\v 29 Isto finalmente vos digo, irmãos: O tempo é breve: O que resta é que não só os que têm mulheres sejam como se as não tivessem.
+\v 30 Mas também os que choram, como se não chorassem, e os que folgam, como se não folgassem: E os que compram, como se não possuíssem:
+\v 31 E os que usam deste mundo, como se dele não usassem: Porque a figura deste mundo passa.
+\v 32 Quero pois que vós vivais sem inquietação. O que está sem mulher, está cuidadoso das coisas que são do Senhor, de como há de agradar a Deus.
+\v 33 Mas o que está com mulher, está cuidadoso das coisas que são do mundo, de como há de dar gosto a sua mulher, e anda dividido.
+\v 34 E a mulher solteira, e a virgem, cuida nas coisas que são do Senhor, para ser santa no corpo, e no espírito. Mas a que é casada, cuida nas coisas que são do mundo, de como agradará ao marido.
+\v 35 Na verdade digo-vos isto para proveito vosso: Não para vos ilaquear, mas somente para o que é honesto, e que vos facilite a orar ao Senhor sem embaraço.
+\v 36 Mas se algum julga o que parece ser desonra própria, quanto a sua filha donzela, o ir-lhe passando a idade de casar, e que assim convém fazer-se-lhe o casamento: Faça o que quiser: Não peca, se casar.
+\v 37 Porque o que formou em seu peito uma firme resolução, não no obrigando a necessidade, mas antes tendo poder na sua própria vontade, e com isto determinou no seu coração conservar a sua filha virgem, bem faz:
+\v 38 Assim que o que casa a sua filha donzela, faz bem: E o que a não casa, faz melhor.
+\v 39 A mulher está ligada à lei por todo o tempo que seu marido vive: Mas se morrer o seu marido, fica ela livre: Case com quem quiser: Contanto que seja no Senhor.
+\v 40 Porém será mais bem-aventurada, se permanecer assim, conforme o meu conselho: E julgo que também eu tenho o Espírito de Deus.
+\c 8
+\p
+\v 1 No tocante porém às coisas que são sacrificadas aos ídolos sabemos que todos temos ciência. A ciência incha, mas a caridade edifica.
+\v 2 E se algum se lisonjeia de saber alguma coisa, este ainda não conheceu de que modo convém que ele saiba.
+\v 3 Mas se algum ama a Deus, esse é conhecido dele.
+\v 4 Acerca porém das viandas, que são imoladas aos ídolos, sabemos que os ídolos não são nada no mundo, e que não há outro Deus, senão só um.
+\v 5 Porque ainda que haja alguns que se chamem deuses, ou no Céu, ou na terra (e assim sejam muitos os deuses, e muitos os senhores):
+\v 6 Para nós, contudo, há só um Deus, o Padre, de quem tiveram o ser todas as coisas, e nós nele: E só um Senhor Jesus Cristo, por quem todas as coisas existem, e nós outros por ele.
+\v 7 Mas nem em todos há conhecimento. Porque alguns até agora com consciência do ídolo, comem como do sacrificado a ídolo: E a consciência destes, como está enferma, é contaminada.
+\v 8 E a comida não nos faz agradáveis a Deus. Porque nem comendo-a, seremos mais ricos: Nem seremos mais pobres, não a comendo.
+\v 9 Mas vede que esta liberdade que tendes, não seja talvez ocasião de tropeço aos fracos.
+\v 10 Porque se algum vir ao que tem ciência estar assentado à mesa no lugar dos ídolos: Porventura com a sua consciência que está enferma, não se animará a comer do sacrificado aos ídolos?
+\v 11 E pela tua ciência perecerá o teu irmão fraco, pelo qual morreu Cristo?
+\v 12 E deste modo pecando contra os irmãos, e ferindo a sua débil consciência, pecais contra Cristo.
+\v 13 Pelo que se a comida serve de escândalo a meu irmão: Nunca jamais comerei carne, por não escandalizar a meu irmão.
+\c 9
+\p
+\v 1 Não sou eu livre? Não sou Apóstolo? Não vi eu a nosso Senhor Jesus Cristo? Não sois vós obra minha no Senhor?
+\v 2 E quando eu não seja Apóstolo a respeito de outros, ao menos sou-o a respeito de vós, porque vós sois o selo do meu Apostolado no Senhor.
+\v 3 Esta é a minha defensa contra aqueles que me perguntam:
+\v 4 Porventura não temos nós direito de comer e de beber?
+\v 5 Acaso não temos nós poder para levar por toda a parte uma mulher irmã, assim como também os outros Apóstolos e os irmãos do Senhor e Cefas?
+\v 6 Ou eu só, e Barnabé, não temos poder de fazer isto?
+\v 7 Quem jamais vai à guerra à sua custa? Quem planta uma vinha, e não come de seu fruto? Quem apascenta um rebanho, e não come do leite do rebanho?
+\v 8 Porventura digo eu isto como homem? Ou não o diz também a lei?
+\v 9 Porque escrito está na lei de Moisés: Não atarás a boca ao boi que debulha. Acaso tem Deus cuidado dos bois?
+\v 10 Não é antes por nós mesmos que ele diz isto? Por certo que por nós é que estão escritas estas coisas: Porque o que lavra, deve lavrar com esperança: E o que debulha, deve-o fazer com esperança de perceber os frutos.
+\v 11 Se nós vos semeamos as coisas espirituais, é porventura muito se recolhermos as temporalidades que vos pertencem?
+\v 12 Se outros participam deste poder sobre vós, por que não mais justamente nós? mas não temos feito uso deste poder: Antes sofremos tudo por não ocasionarmos algum obstáculo ao Evangelho de Cristo.
+\v 13 Não sabeis que os que trabalham no Santuário, comem do que é do Santuário: E que os que servem ao altar, participam justamente do altar?
+\v 14 Por este modo ordenou também o Senhor aos que pregam o Evangelho, que vivessem do Evangelho.
+\v 15 Porém eu de nada disto tenho usado. Nem tão pouco tenho escrito isto, para que se faça assim comigo: Porque tenho por melhor morrer antes que algum me faça perder esta glória.
+\v 16 Porquanto se prego o Evangelho não tenho de que gloriar-me: Pois me é imposta essa obrigação: Porque ai de mim se eu não evangelizar.
+\v 17 Pelo que se o faço de vontade, terei prêmio: E se for por força, a dispensação me veio só a ser encarregada.
+\v 18 Qual é portanto a minha recompensa? Que pregando o Evangelho, dispense eu o Evangelho, sem causar gasto, para não abusar do meu poder no Evangelho.
+\v 19 Porque sendo livre para com todos, me fiz servo de todos, para ganhar muitos mais.
+\v 20 E me fiz para os judeus como judeu, para ganhar os judeus:
+\v 21 Para os que estão debaixo da lei, como se eu estivera debaixo da lei, (não me achando eu debaixo da lei) por ganhar aqueles que estavam debaixo da lei: Para os que estavam sem lei, como se eu estivera sem lei, (ainda que não estava sem a lei de Deus: Mas estando na lei de Cristo) por ganhar os que estavam sem lei.
+\v 22 Fiz-me fraco com os fracos, por ganhar os fracos. Fiz-me tudo para todos, por salvar a todos.
+\v 23 E tudo faço pelo Evangelho: Para dele me fazer participante.
+\v 24 Não sabeis que os que correm no Estádio, correm sim todos, mas um só é que leva o prêmio? Correi de tal maneira que o alcanceis.
+\v 25 E todo aquele que tem de contender, de tudo se abstém, e aqueles certamente por alcançar uma coroa corruptível: Nós porém uma incorruptível.
+\v 26 Pois eu assim corro, não como a coisa incerta; assim pelejo, não como quem açoita o ar:
+\v 27 Mas castigo o meu corpo, e o reduzo à servidão: Para que não suceda que havendo pregado aos outros, venha eu mesmo a ser reprovado.
+\c 10
+\p
+\v 1 Porque não quero, irmãos, que vós ignoreis que nossos pais estiveram todos debaixo da nuvem, e que todos passaram o mar.
+\v 2 E todos foram batizados debaixo da conduta de Moisés, na nuvem e no mar.
+\v 3 E todos comeram dum mesmo manjar espiritual.
+\v 4 E todos beberam duma mesma bebida espiritual, (porque todos bebiam da pedra misteriosa, que os seguia: E esta pedra era Cristo).
+\v 5 Mas de muitos deles Deus se não agradou, pelo que foram prostrados no deserto.
+\v 6 Mas estas coisas foram feitas em figura de nós outros, por que não sejamos cobiçosos de coisas más, como também eles as cobiçaram.
+\v 7 Nem vos façais idólatras, como alguns deles; conforme está escrito: O povo se assentou a comer e a beber, e se levantaram a jogar.
+\v 8 Nem sejamos impuros, como alguns deles foram e morreram em um dia vinte e três mil.
+\v 9 Nem tentemos a Cristo: Como alguns deles o tentaram e pereceram pelas mordeduras das serpentes.
+\v 10 Nem murmureis, como murmuraram alguns deles, e foram mortos pelo exterminador.
+\v 11 Todas estas coisas porém lhes aconteciam a eles em figura, mas foram escritas para escarmento de nós outros, a quem os fins dos séculos têm chegado.
+\v 12 Aquele pois que crê estar em pé, veja não caia.
+\v 13 Vós ainda não experimentastes, senão tentações humanas, mas Deus é fiel, o qual não permitirá que vós sejais tentados mais do que podem as vossas forças; antes fará que tireis ainda vantagem da mesma tentação, para o poderdes suportar.
+\v 14 Pelo que, meus caríssimos, fugi da idolatria.
+\v 15 Eu falo como a prudentes, julgai vós mesmos o que eu vos digo.
+\v 16 Porventura o cálice da bênção, que nós benzemos, não é a comunhão do sangue de Cristo? e o pão, que partimos, não é a participação do corpo do Senhor?
+\v 17 Porque nós todos somos um pão e um corpo, nós todos, que participamos dum mesmo pão.
+\v 18 Considerai a Israel segundo a carne: Os que comem as vítimas, porventura não têm parte com o altar?
+\v 19 Mas que? digo que o que foi sacrificado aos ídolos, é alguma coisa? ou que o ídolo é alguma coisa?
+\v 20 Antes digo que as coisas que sacrificam os gentios, as sacrificam aos demônios, e não a Deus. E eu não quero que vós tenhais sociedade com os demônios: Não podeis beber o cálice do Senhor, e o cálice dos demônios.
+\v 21 Não podeis ser participantes da mesa do Senhor, e da mesa dos demônios.
+\v 22 Queremos porventura irritar com zelos ao Senhor? Acaso somos nós mais fortes do que ele? Tudo me é permitido, mas nem tudo me convém.
+\v 23 Tudo me é permitido, mas nem tudo edifica.
+\v 24 Ninguém busque o que é seu, senão o que é do outro.
+\v 25 De tudo o que se vende na praça, comei, sem perguntar nada por causa da consciência.
+\v 26 Porque do Senhor é a terra, e tudo quanto há nela.
+\v 27 Se algum dos infiéis vos convida e quereis ir: Comei de tudo o que se vos põe diante, não perguntando nada por causa da consciência.
+\v 28 E se algum disser: Isto foi sacrificado aos ídolos: Não no comais em atenção daquele que o advertiu, e por causa da consciência:
+\v 29 E digo a consciência, não a tua, mas a do outro. Porque, a que fim a minha liberdade é julgada pela consciência alheia?
+\v 30 Ainda que eu com graça participo, a que fim darei ocasião a ser blasfemado por uma coisa por que dou graças?
+\v 31 Logo, ou vós comais, ou bebais, ou façais qualquer outra coisa: Fazei tudo para glória de Deus.
+\v 32 Portai-vos sem dar escândalo, nem aos judeus, nem aos gentios, nem à igreja de Deus.
+\v 33 Como também eu em tudo procuro agradar a todos, não buscando o que me é de proveito, senão o de muitos: Para que sejam salvos.
+\c 11
+\p
+\v 1 Sede meus imitadores, bem como eu também o sou de Cristo.
+\v 2 Eu vos louvo pois, irmãos, porque em tudo vos lembrais de mim: E guardais as minhas instruções, como vo-las ensinei.
+\v 3 Porém quero que vós outros saibais que Cristo é a cabeça de todo o varão: E o varão a cabeça da mulher: E Deus a cabeça de Cristo.
+\v 4 Todo o homem que faz oração, ou que profetiza com a cabeça coberta desonra a sua cabeça.
+\v 5 E toda a mulher que faz oração, ou que profetiza não tendo coberta a cabeça, desonra a sua cabeça, porque é como se estivesse rapada.
+\v 6 Portanto, se a mulher se não cobre, tosquie-se também. E se para a mulher é uma desonra tosquiar-se, ou rapar-se, então cubra a sua cabeça.
+\v 7 O varão, na verdade, não deve cobrir a sua cabeça: Porque é a imagem e glória de Deus, mas a mulher é a glória do varão.
+\v 8 Porque não foi feito o varão da mulher; mas a mulher do varão.
+\v 9 E não foi outrossim criado o varão por causa da mulher, mas sim a mulher por causa do varão.
+\v 10 Por isso deve a mulher trazer o poder sobre a sua cabeça por causa dos Anjos.
+\v 11 Contudo isso nem o varão é sem a mulher: Nem a mulher sem o varão no Senhor.
+\v 12 Porque como a mulher foi tirada do varão, assim também o varão é concebido pela mulher: Mas todas as coisas vêm de Deus.
+\v 13 Julgai lá vós mesmos: É decente que uma mulher faça oração a Deus, não tendo véu?
+\v 14 Nem a mesma natureza vo-lo ensina, já quanto ao varão, se ele deixasse com efeito crescer os cabelos, isto é para ele uma ignomínia?
+\v 15 E pelo contrário é glória para a mulher deixá-los crescer; porque eles lhe foram dados em lugar de véu.
+\v 16 Se porém algum quiser ser contencioso: Nós não temos tal costume, nem a igreja de Deus.
+\v 17 Isto pois vos prescrevo: Não vos dando a minha aprovação, por saber que vos não ajuntais para melhor, senão para pior.
+\v 18 Porque em primeiro lugar ouço que quando vos ajuntais na igreja, há entre vós divisões, e eu em parte o creio.
+\v 19 Pois é necessário que até haja heresias para que também os que são provados, fiquem manifestos entre vós.
+\v 20 De maneira que quando vos congregais em um corpo, não é já para comer a Ceia do Senhor.
+\v 21 Porque se antecipa cada um a comer a sua ceia particular, e uns têm na verdade fome: E outros estão mui fartos.
+\v 22 Porventura não tendes vós as vossas casas, para lá comerdes e beberdes? Ou desprezais a igreja de Deus, e envergonhais aqueles que não têm? Que vos direi? Louvar-vos-ei? Nisto não vos louvo.
+\v 23 Porque eu recebi do Senhor o que também vos ensinei a vós, que o Senhor Jesus, na noite em que foi entregue, tomou o pão,
+\v 24 e dando graças, o partiu, e disse: Recebei, e comei: Este é o meu corpo, que será entregue por amor de vós: Fazei isto em memória de mim.
+\v 25 Por semelhante modo, depois de haver ceado, tomou também o cálice, dizendo: Este cálice é o novo testamento no meu sangue: Fazei isto em memória de mim, todas as vezes que o beberdes.
+\v 26 Porque todas as vezes que comerdes este pão, e beberdes este cálice: Anunciareis a morte do Senhor, até que ele venha.
+\v 27 Portanto, todo aquele que comer este pão, ou beber o cálice do Senhor indignamente, será réu do corpo, e do sangue do Senhor.
+\v 28 Examine-se pois a si mesmo o homem: E assim coma deste pão, e beba deste cálice.
+\v 29 Porque todo aquele que o come, e bebe indignamente, come e bebe para si a condenação: Não discernindo o corpo do Senhor.
+\v 30 Esta é a razão por que entre vós há muitos enfermos e sem forças, e muitos que dormem.
+\v 31 Ora se nos examinássemos a nós mesmos, é certo que não seríamos julgados.
+\v 32 Mas quando nós somos julgados, somos corrigidos do Senhor, para não sermos condenados com este mundo.
+\v 33 Portanto, irmãos meus, quando vos ajuntais a comer, esperai uns pelos outros.
+\v 34 Se algum tem fome, coma em casa: Para que vos não ajunteis para juízo. No tocante às demais coisas eu as ordenarei quando for.
+\c 12
+\p
+\v 1 E sobre os dons espirituais, não quero, irmãos, que vivais em ignorância.
+\v 2 Sabeis que quando éreis gentios, concorríeis aos simulacros, mudos conforme éreis levados.
+\v 3 Portanto vos faço saber que ninguém, que fala pelo espírito de Deus, diz anátema a Jesus. E ninguém pode dizer Senhor Jesus senão pelo Espírito Santo.
+\v 4 Há pois repartição de graças, mas um mesmo é o espírito:
+\v 5 E os ministérios são diversos, mas um mesmo é o Senhor:
+\v 6 Também as operações são diversas, mas um mesmo Deus é o que obra tudo em todos.
+\v 7 E a cada um é dada a manifestação do espírito para proveito.
+\v 8 Porque a um pelo espírito é dada a palavra de sabedoria: A outro porém a palavra de ciência, segundo o mesmo espírito:
+\v 9 A outro a fé pelo mesmo espírito: A outro graça de curar as doenças em um mesmo espírito:
+\v 10 A outro a operação de milagres, a outro a profecia, a outro o discernimento dos espíritos, a outro a variedade de línguas, a outro a interpretação das palavras.
+\v 11 Mas todas estas coisas obra só um e o mesmo espírito repartindo a cada um como quer.
+\v 12 Porque assim como o corpo é um, e tem muitos membros, e todos os membros do corpo, ainda que sejam muitos, são contudo um só corpo: Assim também Cristo.
+\v 13 Porque num mesmo espírito fomos batizados todos nós, para sermos um mesmo corpo, ou sejamos judeus, ou gentios, ou servos, ou livres: E todos temos bebido em um mesmo espírito.
+\v 14 Porque também o corpo não é um só membro, mas muitos.
+\v 15 Se disser o pé: Porque não sou mão, não sou do corpo: Acaso deixa ele por isso de ser do corpo?
+\v 16 E se a orelha disser: Uma vez que eu não sou olho, não sou do corpo: Porventura deixa ela por isso de ser do corpo?
+\v 17 Se o corpo todo fosse olho: Onde estaria o ouvido? Se fosse todo ouvido: Onde estaria o olfato?
+\v 18 Agora porém Deus pôs os membros no corpo, cada um deles assim como quis.
+\v 19 Se todos os membros porém fossem um só membro, onde estaria o corpo?
+\v 20 Mas a verdade é que são muitos os membros; e um só corpo.
+\v 21 Ora, o olho não pode dizer à mão: Eu não necessito do teu préstimo: Nem também a cabeça pode dizer aos pés: Vós não me sois necessários.
+\v 22 Antes pelo contrário, os membros do corpo, que parecem mais fracos, são os mais necessários:
+\v 23 E os que temos por mais vis membros do corpo, a esses cobrimos com mais decoro: E os que em nós são menos honestos, os recatamos com maior decência.
+\v 24 Porque os que em nós são mais honestos, não têm necessidade de nada: Mas Deus atemperou o corpo, dando honra mais avultada àquele membro que a não tinha em si,
+\v 25 para que não haja cisma no corpo, mas antes conspirem mutuamente todos os membros a se ajudarem uns aos outros.
+\v 26 De maneira que se algum mal padece um membro, todos os membros padecem com ele: Ou se um membro recebe glória, todos os membros se regozijam com ele.
+\v 27 Vós outros pois sois corpo de Cristo, e membros uns dos outros.
+\v 28 E assim a vários pôs Deus na Igreja, primeiramente os Apóstolos, secundariamente os profetas, em terceiro lugar os doutores, depois os que têm a virtude de obrar milagres, depois os que têm a graça de curar doenças, os que têm o dom de assistir a seus irmãos, os que têm o dom de governar, os que têm o dom de falar diversas línguas, os que têm o dom de as interpretar.
+\v 29 São porventura todos Apóstolos? São todos profetas? São todos doutores?
+\v 30 Fazem todos porventura milagres? Têm todos a graça de curar doenças? Falam todos muitas línguas? Têm todos o dom de as interpretar?
+\v 31 Entre estes dons aspirai pois aos que são melhores. Mas eu ainda vou a mostrar-vos outro caminho mais excelente.
+\c 13
+\p
+\v 1 Se eu falar as línguas dos homens, e dos Anjos, e não tiver caridade, sou como o metal que soa, ou como o sino que tine.
+\v 2 E se eu tiver o dom de profecia, e conhecer todos os mistérios, e quanto se pode saber: E se tiver toda a fé, até o ponto de transportar montes, e não tiver caridade, não sou nada.
+\v 3 E se eu distribuir todos os meus bens em o sustento dos pobres, e se entregar o meu corpo para ser queimado, se todavia não tiver caridade, nada disto me aproveita.
+\v 4 A caridade é paciente, é benigna, a caridade não é invejosa, não obra temerária, nem precipitadamente, não se ensoberbece.
+\v 5 Não é ambiciosa, não busca os seus próprios interesses, não se irrita, não suspeita mal.
+\v 6 Não folga com a injustiça, mas folga com a verdade.
+\v 7 Tudo tolera, tudo crê, tudo espera, tudo sofre.
+\v 8 A caridade nunca jamais há de acabar, ou deixem de ter lugar as profecias, ou cessem as línguas, ou seja abolida a ciência.
+\v 9 Porque em parte conhecemos, e em parte profetizamos.
+\v 10 Mas quando vier o que é perfeito, abolido será o que é em parte.
+\v 11 Quando eu era menino, falava como menino, julgava como menino, discorria como menino. Mas depois que eu cheguei a ser homem feito, dei de mão às coisas que eram de menino.
+\v 12 Nós agora vemos a Deus como por um espelho em enigmas, mas então face a face. Agora conheço-o em parte, mas então hei de conhecê-lo, como eu mesmo sou também dele conhecido.
+\v 13 Agora pois permanecem a Fé, a Esperança, a Caridade, estas três virtudes; porém, a maior delas é a Caridade.
+\c 14
+\p
+\v 1 Segui a caridade, anelai aos dons espirituais, e sobre todos ao de profecia.
+\v 2 Porque o que fala uma língua desconhecida, não fala a homens, senão a Deus: Porque nenhum o ouve, e em Espírito fala mistérios.
+\v 3 Mas o que profetiza, fala aos homens para sua edificação, e exortação, e consolação.
+\v 4 O que fala uma língua desconhecida, se edifica a si mesmo, porém o que profetiza, edifica a Igreja de Deus.
+\v 5 Quero pois que todos vós tenhais o dom de línguas: Porém muito mais que profetizeis. Porque maior é o que profetiza que o que fala diversas línguas, a não ser que também ele interprete, de maneira que a Igreja receba edificação.
+\v 6 Agora pois, irmãos, se eu for ter convosco falando em diversas línguas, de que vos aproveitarei eu, se vos não falar ou por revelação, ou por ciência, ou por profecia, ou por doutrina?
+\v 7 Certamente as coisas inanimadas, que fazem consonância, como a flauta, ou a cítara: Se não fizerem diferença de sons, como se distinguirá o que se canta à flauta, ou o que se toca na cítara?
+\v 8 Porque se a trombeta der um som confuso, quem se preparará para a batalha?
+\v 9 Assim também vós, se pela língua não derdes palavras inteligíveis: Como se entenderá o que se diz? Porque sereis como quem fala ao vento.
+\v 10 Há, como acontece, tantos gêneros de línguas neste mundo, e nada há sem voz.
+\v 11 Se eu pois não entender o que significam as palavras, serei um bárbaro para aquele a quem falo: E o que fala, sê-lo-á para mim do mesmo modo.
+\v 12 Assim também vós, porquanto sois desejosos de dons espirituais, procurai abundar neles, para edificação da Igreja.
+\v 13 E por isso o que fala uma língua desconhecida: Peça o dom de a interpretar.
+\v 14 Porque se eu orar numa língua estrangeira, verdade é que o meu espírito ora, mas o meu entendimento fica sem fruto.
+\v 15 Que farei eu logo? Orarei com o espírito, orarei também com a mente: Cantarei com o espírito, cantarei também com a mente.
+\v 16 Mas se louvares com o espírito: O que ocupa o lugar de simples povo como dirá Amém sobre a tua bênção? visto não entender ele o que tu dizes.
+\v 17 Verdade é que tu dás bem as graças: Mas o outro não é edificado.
+\v 18 Graças dou ao meu Deus, que falo todas as línguas que vós falais.
+\v 19 Mas eu antes quero falar na Igreja cinco palavras da minha inteligência, para instruir também aos outros: Do que dez mil palavras em língua estranha.
+\v 20 Irmãos, não sejais meninos no sentido, mas sede pequeninos na malícia: E sede perfeitos no sentido.
+\v 21 Na Lei está escrito: Em outras línguas, e noutros lábios falarei pois a este povo: E nem ainda assim me ouvirão, diz o Senhor.
+\v 22 E assim as línguas são para sinal, não aos fiéis, mas aos infiéis: Porém as profecias, não aos infiéis, mas aos fiéis.
+\v 23 Se pois toda a Igreja se congregar em um corpo, e todos falarem línguas diversas, e entrarem então idiotas, ou infiéis: Não dirão porventura que estais loucos?
+\v 24 Porém se profetizarem todos, e entrarem ali um infiel, ou um idiota, de todos é convencido, de todos é julgado:
+\v 25 As causas ocultas do seu coração se fazem manifestas: E assim prostrado com a face em terra adorará a Deus, declarando que Deus verdadeiramente está entre vós.
+\v 26 Pois que haveis de fazer, irmãos? Quando vos congregais, se cada um de vós tem o dom de compor salmos; tem o de doutrina, tem o de revelação, tem o de línguas, tem o de as interpretar: Faça-se tudo isto para edificação.
+\v 27 Ou se alguns têm o dom de línguas, não falem senão dois, ou quando muito três, e um depois do outro, e haja algum que interprete o que eles disserem.
+\v 28 E se não houver intérprete, estejam calados na igreja, e não falem senão consigo, e com Deus.
+\v 29 Pelo que toca porém aos profetas, falem também só dois, ou três, e os mais julguem o que ouvirem.
+\v 30 E se neste tempo for feita qualquer revelação a algum outro dos que se acham assentados, cale-se o que falava primeiro.
+\v 31 Porque vós podeis profetizar todos, um depois do outro: Para assim aprenderem todos, e serem todos exortados ao bem:
+\v 32 Porque os espíritos dos profetas estão sujeitos aos profetas.
+\v 33 Porquanto Deus não é Deus de dissensão, senão de paz: Como eu também o ensino em todas as igrejas dos santos.
+\v 34 As mulheres estejam caladas nas igrejas porque lhes não é permitido falar, mas devem estar sujeitas, como também o ordena a lei.
+\v 35 E se querem aprender alguma coisa, perguntem-na em casa a seus maridos. Porque é coisa indecente para uma mulher o falar na igreja.
+\v 36 Porventura é dentre vós que saiu a palavra de Deus? Ou não veio ela senão para vós?
+\v 37 Se algum crê ser profeta, ou espiritual, reconheça que as coisas, que vos escrevo, são mandamentos do Senhor.
+\v 38 Se algum porém o quer ignorar, será ignorado.
+\v 39 Assim que, irmãos, tende emulação ao dom de profetizar: E não proibais o uso do dom de línguas.
+\v 40 Mas faça-se tudo com decência, e com ordem.
+\c 15
+\p
+\v 1 Ponho-vos pois presente, irmãos, o Evangelho que vos preguei, o qual também vós recebestes, e nele ainda perseverais.
+\v 2 Pelo qual é certo que sois salvos: Se todavia o conservais, como eu vo-lo preguei, salvo se em vão o crestes.
+\v 3 Porque desde o princípio eu vos ensinei o mesmo que havia aprendido: Que Cristo morreu por nossos pecados, segundo as Escrituras.
+\v 4 E que foi sepultado, e que ressurgiu ao terceiro dia segundo as mesmas Escrituras:
+\v 5 E que foi visto por Cefas, e depois disto pelos onze.
+\v 6 Depois foi visto por mais de quinhentos irmãos estando juntos: Dos quais ainda hoje em dia vivem muitos, e alguns são já mortos:
+\v 7 Depois foi visto de Tiago, logo de todos os Apóstolos:
+\v 8 E ultimamente, depois de todos os mais, foi também visto de mim, como dum aborto.
+\v 9 Porque eu sou o mínimo dos Apóstolos, que não sou digno de ser chamado Apóstolo, porque persegui a igreja de Deus.
+\v 10 Mas pela graça de Deus, sou o que sou, e a sua graça não tem sido vã em mim; antes tenho trabalhado mais copiosamente que todos eles: Não eu contudo, mas a graça de Deus comigo.
+\v 11 Porque seja eu, ou sejam eles: Assim vo-lo pregamos, e assim crestes.
+\v 12 E se se prega que Cristo ressuscitou dentre os mortos, como dizem alguns entre vós outros que não há ressurreição de mortos?
+\v 13 Pois se não há ressurreição de mortos: Nem Cristo ressuscitou.
+\v 14 E se Cristo não ressuscitou, é logo vã a nossa pregação, é também vã a vossa fé:
+\v 15 E somos assim mesmo convencidos por falsas testemunhas de Deus: Porque demos testemunho contra Deus, dizendo que ressuscitou a Cristo, ao qual não ressuscitou, se os mortos não ressuscitam.
+\v 16 Porque se os mortos não ressuscitam, também Cristo não ressuscitou.
+\v 17 E se Cristo não ressuscitou, é vã a vossa fé, porque ainda permaneceis nos vossos pecados.
+\v 18 Também por conseguinte os que dormiram em Cristo, pereceram.
+\v 19 Se nesta vida tão somente esperamos em Cristo, somos nós os mais infelizes de todos os homens.
+\v 20 Mas agora ressuscitou Cristo dentre os mortos, sendo ele as primícias dos que dormem.
+\v 21 Porque como a morte veio na verdade por um homem, também por um homem deve vir a ressurreição dos mortos.
+\v 22 E assim como em Adão morrem todos, assim também todos serão vivificados em Cristo,
+\v 23 mas cada um em sua ordem: as primícias foi Cristo: Depois os que são de Cristo, que creram na sua vinda.
+\v 24 Depois será o fim: Quando tiver entregado o Reino a Deus e ao Padre, quando houver destruído todo o principado, e poder, e virtude.
+\v 25 Porque é necessário que ele reine até que ponha todos os seus inimigos debaixo dos seus pés.
+\v 26 Ora, o último inimigo destruído será a morte: Porque todas as coisas sujeitou debaixo dos pés dele. E quando diz:
+\v 27 Tudo está sujeito a ele, excetua-se sem dúvida aquele que lhe sujeitou a ele todas as coisas.
+\v 28 E quando tudo lhe estiver sujeito: Então ainda o mesmo Filho estará sujeito àquele que sujeitou a ele todas as coisas, para que Deus seja tudo em todos.
+\v 29 De outra sorte, que farão os que se batizam pelos mortos, se absolutamente os mortos não ressuscitam? Pois por que até se batizam por eles?
+\v 30 Por que nos expomos também nós a perigos a toda a hora?
+\v 31 Cada dia, irmãos, morro pela vossa glória, a qual tenho em Jesus Cristo Senhor nosso.
+\v 32 Se (como homem) eu batalhei com as bestas em Éfeso, que me aproveita isso, se não ressuscitam os mortos? comamos, e bebamos, porque amanhã morreremos.
+\v 33 Não vos deixeis enganar: As ruins conversações corrompem os bons costumes.
+\v 34 Vigiai, justos, e não pequeis: Porque alguns não têm o conhecimento de Deus, para vergonha vossa o digo.
+\v 35 Mas dirá algum: Como ressuscitarão os mortos? ou em que qualidade de corpo virão?
+\v 36 Como és insipiente! O que tu semeias, não se vivifica, se primeiro não morre.
+\v 37 E quando tu semeias, não semeias o corpo da planta que há de nascer, senão o mero grão, como, por exemplo, de trigo, ou de algum dos outros.
+\v 38 Porém Deus lhe dá o corpo como lhe apraz: E a cada uma das sementes o seu próprio corpo.
+\v 39 Nem toda a carne é uma mesma carne, mas uma certamente é a dos homens, e outra a dos animais, uma a das aves e outra a dos peixes.
+\v 40 E corpos há celestiais, e corpos terrestres: Mas uma é por certo a glória dos celestiais, e outra a dos terrestres:
+\v 41 Uma é a claridade do sol, outra a claridade da lua, e outra a claridade das estrelas. E ainda há diferença de estrela a estrela na claridade:
+\v 42 Assim também a ressurreição dos mortos. Semeia-se o corpo em corrupção, ressuscitará em incorrupção.
+\v 43 Semeia-se em vileza, ressuscitará em glória: Semeia-se em fraqueza, ressuscitará em vigor:
+\v 44 É semeado o corpo animal, ressuscitará o corpo espiritual. Se há corpo animal, também o há espiritual, assim como está escrito:
+\v 45 Foi feito o primeiro homem Adão em alma vivente, o último Adão em espírito vivificante.
+\v 46 Mas não primeiro o que é espiritual, senão o que é animal; depois o que é espiritual.
+\v 47 O primeiro homem formado da terra, é terreno: O segundo homem, do Céu, celestial.
+\v 48 Qual foi o terreno, tais são também os terrenos: e qual é o celestial, tais são também os celestiais.
+\v 49 Pelo que, assim como trouxemos a imagem do terreno, tragamos também a imagem do celestial.
+\v 50 Mas digo isto, irmãos, que a carne e o sangue não podem possuir o reino de Deus: Nem a corrupção possuirá a incorruptibilidade.
+\v 51 Eis aqui vos digo um mistério: Todos certamente ressuscitaremos, mas nem todos seremos mudados.
+\v 52 Num momento, num abrir e fechar de olhos, ao som da última trombeta. Porque uma trombeta soará, e os mortos ressuscitarão incorruptíveis: E nós outros seremos mudados.
+\v 53 Porque importa que este corpo corruptível se revista da incorruptibilidade: E que este corpo mortal se revista da imortalidade.
+\v 54 E quando este corpo mortal se revestir da imortalidade, então se cumprirá a palavra que está escrita: Tragada foi a morte na vitória.
+\v 55 Onde está, ó morte, a tua vitória? Onde está, ó morte, o teu aguilhão?
+\v 56 Ora, o aguilhão da morte é o pecado: E a força do pecado é a lei.
+\v 57 Porém graças a Deus, que nos deu a vitória por nosso Senhor Jesus Cristo.
+\v 58 Portanto, meus amados irmãos, estai firmes, e constantes: Crescendo sempre na obra do Senhor, sabendo que o vosso trabalho não é vão no Senhor.
+\c 16
+\p
+\v 1 Quanto porém às coletas, que se fazem a benefício dos Santos, fazei também vós o mesmo que eu ordenei às igrejas da Galácia.
+\v 2 Ao primeiro dia da semana, cada um de vós ponha de parte alguma soma em sua casa, guardando assim o que bem lhe parecer: Para que se não façam as coletas quando eu chegar.
+\v 3 E quando eu for presente: Aos que vós aprovardes por cartas, a esses tais enviarei eu, para que levem a Jerusalém o vosso socorro.
+\v 4 E se a coisa merecer, que também vá eu mesmo, irão comigo.
+\v 5 Eu porém irei ver-vos, depois que tiver passado pela Macedônia: Porque tenho de passar pela Macedônia.
+\v 6 E talvez que ficarei convosco, e passarei também o inverno: Para que vós me acompanheis aonde eu houver de ir.
+\v 7 Porque não vos quero agora ver de passagem, antes espero demorar-me algum tempo convosco, se o Senhor o permitir.
+\v 8 E ficarei em Éfeso até à festa de Pentecostes.
+\v 9 Porque se me abriu uma porta grande, e espaçosa: E os adversários são muitos.
+\v 10 E se vier Timóteo, vede que esteja sem temor entre vós: Porque trabalha na obra do Senhor, assim como eu também.
+\v 11 Portanto nenhum o tenha em pouco: Antes o acompanhai em paz, para que venha ter comigo: Porque o espero com os irmãos.
+\v 12 E vos faço saber do irmão Apolo, que lhe roguei muito que passasse a vós outros com os irmãos: E na verdade não foi sua vontade o ir agora ter convosco: Mas irá quando tiver oportunidade.
+\v 13 Vigiai, estai firmes na fé, portai-vos varonilmente, e fortalecei-vos.
+\v 14 Todas as vossas obras sejam feitas em caridade.
+\v 15 Rogo-vos porém, irmãos, pois já conheceis a casa de Estéfanas, e de Fortunato, e de Acaico; porque são as primícias da Acaia, e se consagraram ao serviço dos Santos:
+\v 16 Que não só vós sejais obedientes a estes tais, mas também a todo aquele que nos ajuda, e trabalha.
+\v 17 E eu me alegro com a vinda de Estéfanas, e de Fortunato, e de Acaico: Porque o que a vós vos faltava, eles o supriram:
+\v 18 Porque recrearam assim o meu espírito, como o vosso. Tende pois consideração com tais pessoas.
+\v 19 As igrejas da Ásia vos saúdam. Muito vos saúdam no Senhor, Áquila, e Priscila, com a igreja de sua casa: Na qual até me acho hospedado.
+\v 20 Todos os irmãos vos saúdam. Saudai-vos uns aos outros no ósculo santo.
+\v 21 Eu, Paulo, escrevi de meu próprio punho a seguinte saudação.
+\v 22 Se algum não ama a nosso Senhor Jesus Cristo, seja anátema, Maran-Ata.
+\v 23 A graça de nosso Senhor Jesus Cristo seja convosco.
+\v 24 O meu amor é por vós todos em Jesus Cristo. Amém.
